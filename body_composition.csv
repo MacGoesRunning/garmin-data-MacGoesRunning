@@ -1,2 +1,2 @@
-boneMass,metabolicAge,sourceType,weightDelta,date,muscleMass,bmi,calendarDate,visceralFat,timestampGMT,physiqueRating,bodyFat,bodyWater,weight,samplePk
-,,MANUAL,,1791757672422,,,2026-10-11,,1791754072422,,,,66900.0,1791754080625
+weight,bodyFat,bmi,muscleMass,bodyWater,sourceType,date,boneMass,metabolicAge,physiqueRating,timestampGMT,samplePk,visceralFat,weightDelta,calendarDate
+66900.0,,,,,MANUAL,1791757672422,,,,1791754072422,1791754080625,,,2026-10-11
