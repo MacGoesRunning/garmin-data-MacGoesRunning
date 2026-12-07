@@ -1,3 +1,3 @@
-samplePk,bmi,muscleMass,timestampGMT,date,metabolicAge,weightDelta,weight,bodyFat,physiqueRating,sourceType,visceralFat,boneMass,calendarDate,bodyWater
-1796508328677,22.319489458384844,,1796324706042,1796324706042,,,66800.0,,,MANUAL,,,2026-12-03,
-1791754080625,,,1791754072422,1791757672422,,,66900.0,,,MANUAL,,,2026-10-11,
+boneMass,calendarDate,bodyWater,date,samplePk,sourceType,bmi,metabolicAge,timestampGMT,weightDelta,weight,muscleMass,bodyFat,physiqueRating,visceralFat
+,2026-12-03,,1796324706042,1796508328677,MANUAL,22.319489458384844,,1796324706042,,66800.0,,,,
+,2026-10-11,,1791757672422,1791754080625,MANUAL,,,1791754072422,,66900.0,,,,
